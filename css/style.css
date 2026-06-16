@@ -1,0 +1,263 @@
+/* Styling for intro/about overlay */
+#intro-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(3px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Intro content container */
+#intro-box {
+    background: white;
+    padding: 35px;
+    max-width: 480px;
+    border-radius: 8px;
+    text-align: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35)
+}
+
+/* Intro title styling */
+#intro-box h1 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 28px;
+}
+
+/* Intro subtitle styling */
+#intro-box h3 {
+    margin-top: 0;
+    font-weight: normal;
+    color: #555;
+}
+
+/* Intro paragraph styling */
+#intro-box p {
+    line-height: 1.5;
+}
+
+/* Explore Map button styling */
+#enter-map {
+    margin-top: 18px;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    background: #d62d2d;
+    color: white;
+    cursor: pointer;
+}
+
+/* Hover effect for explore button */
+#enter-map:hover {
+    background: #b52424
+}
+
+/* Makes the map fill the screen */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Styling for page header */
+#page-header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    font-family: Arial, sans-serif;
+    flex: 0 0 auto;
+}
+
+#page-header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+#page-header p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* Leaflet map container */
+#map {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 0;
+}
+
+/* Sequence control styling */
+.sequence-control-container {
+    width: 360px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 6px 10px;
+    border: solid #999 1px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.range-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: 1;
+    margin: 0 12px;
+    width: 250px;
+    height: 8px;
+    background: #d9d9d9;
+    border-radius: 5px;
+    outline: none;
+    accent-color: #d62d2d;
+    margin: 0 10px;
+}
+
+/* Slider styling for chrome/safari */
+.range-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #d62d2d;
+    border: 2px solid white;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+}
+
+/* Slider styling for firefox */
+.range-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #d62d2d;
+    border: 2px solid white;
+    box-shadow: 0 0 3px rgba(0,0,0,0.4);
+    cursor: pointer;
+}
+
+.range-slider::-moz-range-track {
+    height: 8px;
+    background: #d9d9d9;
+    border-radius: 5px;
+}
+
+/* Sequence button styling */
+.step {
+    width: 40px;
+    height: 30px;
+    border: 1px solid #999;
+    background-color: #ffffff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hover effect */
+.step:hover {
+    background-color: #f2f2f2;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+/* Click effect */
+.step:active {
+    background-color: #e0e0e0;
+}
+
+/* Position forward and reverse buttons */
+#forward {
+    float: right;
+}
+
+#reverse {
+    float: left;
+}
+
+/* Legend styling */
+.legend-control-container {
+    width: 180px;
+    height: auto;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    text-align: center;
+    border: solid gray 1px;
+}
+
+.temporalLegend {
+    margin: 0 0 8px 0;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+#attribute-legend {
+    display: block;
+    margin: 0 auto;
+}
+
+.legend-circle {
+    fill: #ff0000;
+    fill-opacity: 0.8;
+    stroke: #000000;
+}
+
+#attribute-legend text{
+    font-size: 10px;
+    font-family: sans-serif;
+}
+
+/* Reset button styling */
+.reset-control-container {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.reset-control-container button {
+    background: white;
+    border: 1px solid #999;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.reset-control-container button:hover {
+    background: #f2f2f2;
+}
+
+/* About button styling */
+.about-control-container button {
+    background: white;
+    border: 1px solid #999;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.about-control-container button:hover {
+    background: #f2f2f2;
+}

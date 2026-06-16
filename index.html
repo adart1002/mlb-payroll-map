@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+            <title>MLB Payroll Geography (2019-2025)</title>
+
+        <!--put your external stylesheet links here-->
+        <link rel="stylesheet" href="lib\leaflet\dist\leaflet.css">
+        <link rel="stylesheet" href="css/style.css">
+        <!--[if IE<9]>
+            <link rel="stylesheet" href="css/style.ie.css">
+        <![endif]-->
+
+         <!--you can also place internal styles here;
+             place these within <style> tags-->
+        
+    </head>
+
+    <body>
+        <!--put your initial page content here-->
+
+        <!--HTML for intro/about overlay-->
+        <div id="intro-overlay">
+            <div id="intro-box">
+                <h2>MLB Payroll Geography (2019-2025)</h2>
+                <p>
+                    This interactive map illustrates the distribution of Major League Baseball team payrolls across the United States and their evolution over time. Large circles represent higher team payrolls.
+                </p>
+                <p>
+                    MLB payrolls are a controversial topic in professional baseball. Unlike other North American professional sports teams, the MLB has no salary cap, meaning that teams and their owners can spend as much money as possible to acquire the best players. Critics argue that this makes it easier for big-market teams and cities such as New York and Los Angeles to dominate the playing field. Others argue that the lack of a salary cap allows for organic team building.
+                </p>
+                <p>
+                    Consider how geography, market size, and team history influence team spending patterns as you use this map.
+                </p>
+                <p>
+                    Use the slider to track payrolls from 2019 to 2025. Click a team to its respective payroll for a certain season.
+                </p>
+                <p>
+                    Data from 
+                    <a href="https://www.mlb.com/team" target="_blank">MLB</a>, 
+                    <a href="https://www.stevetheump.com/Payrolls.htm" target="_blank">Steve the Ump</a>, and 
+                    <a href="https://www.spotrac.com/news/_/id/856/2019-opening-day-mlb-payrolls" target="_blank">Spotrac</a>.
+                    Basemap from 
+                    <a href="https://leaflet-extras.github.io/leaflet-providers/preview/" target="_blank">Carto</a>.
+                    Map Design by Drew Dart.
+                </p>
+                <button id="enter-map">Explore the Map</button>
+            </div>
+        </div>
+
+        <!--HTML for page header-->
+        <header id="page-header">
+            <h1>MLB Payroll Geography</h1>
+            <p>How Major League Baseball team payrolls change across the 2019 to 2025 seasons</p>
+        </header>
+        
+        <div id="map"></div>
+        <div id="panel"></div>
+
+        <!--you can also use this space for internal scripts;
+        place these within <script> tags-->
+
+        <!--put your external script links here-->
+        <script type="text/javascript" src="lib\leaflet\dist\leaflet-src.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>
