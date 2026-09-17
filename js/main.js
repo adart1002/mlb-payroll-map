@@ -34,9 +34,8 @@ map.options.maxBoundsViscosity = 1.0;
 var teamLayer;
 
 // Adds basemap from Carto
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+L.tileLayer('https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png?key=cb1_3p40_1_61abe2d519b2a90fd0510078', {
     attribution: '&copy; OpenStreetMap &copy; CARTO',
-    subdomains: 'abcd',
     maxZoom: 19
 }).addTo(map);
 
